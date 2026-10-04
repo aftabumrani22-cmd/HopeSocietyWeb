@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" role="img" aria-labelledby="title">
+  <title id="title">Hope Peace League</title>
+  <rect width="520" height="190" rx="20" fill="#fff"/>
+  <g transform="translate(16 17)">
+    <path d="M106 76C77 35 43 39 36 42c20 8 31 22 40 43-25-19-49-18-59-13 22 12 37 28 53 45 13 14 27 23 43 28-2-23-2-45-7-69Z" fill="#2775b9"/>
+    <path d="M111 76c29-41 63-37 70-34-20 8-31 22-40 43 25-19 49-18 59-13-22 12-37 28-53 45-13 14-27 23-43 28 2-23 2-45 7-69Z" fill="#2775b9"/>
+    <path d="M110 4C91 25 94 45 110 61c16-16 19-36 0-57Z" fill="#f6da00"/>
+    <path d="M82 14c-4 25 7 42 28 49 7-22-2-40-28-49ZM138 14c4 25-7 42-28 49-7-22 2-40 28-49ZM58 38c4 23 20 35 43 34-1-23-16-36-43-34ZM162 38c-4 23-20 35-43 34 1-23 16-36 43-34Z" fill="#f6da00"/>
+    <path d="M104 68h12v80h-12z" fill="#2775b9"/>
+  </g>
+  <g fill="#2e75b6" font-family="Arial,Helvetica,sans-serif" font-weight="700">
+    <text x="248" y="91" font-size="43" letter-spacing="1">HOPE PEACE</text>
+    <text x="248" y="139" font-size="43" letter-spacing="1">LEAGUE</text>
+  </g>
+</svg>

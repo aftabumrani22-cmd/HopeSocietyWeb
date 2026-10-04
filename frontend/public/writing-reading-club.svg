@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" role="img" aria-labelledby="title">
+  <title id="title">Hope Writing and Reading Club</title>
+  <rect width="420" height="210" rx="20" fill="#fff"/>
+  <g stroke="#f0cc28" stroke-width="2" opacity=".75">
+    <path d="M210 8v45M178 15l14 43M242 15l-14 43M149 33l27 35M271 33l-27 35M126 58l39 25M294 58l-39 25M111 88l47 13M309 88l-47 13"/>
+  </g>
+  <g fill="#2166a3">
+    <path d="M210 49c-16 16-20 41-11 61l11 20 11-20c9-20 5-45-11-61Z"/>
+    <path d="m210 58 26 28-17 15-9-15-9 15-17-15Z"/>
+    <path d="M204 96h12l-6 28Z" fill="#fff"/>
+    <path d="M164 113c14-9 30-8 43 2l-21 15-23-4ZM256 113c-14-9-30-8-43 2l21 15 23-4Z"/>
+    <path d="M183 127c10-9 20-11 27-7-8 14-17 20-30 20ZM237 127c-10-9-20-11-27-7 8 14 17 20 30 20Z"/>
+  </g>
+  <text x="210" y="174" text-anchor="middle" fill="#18466d" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing=".4">HOPE WRITING &amp; READING</text>
+  <text x="210" y="198" text-anchor="middle" fill="#18466d" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">CLUB</text>
+</svg>
